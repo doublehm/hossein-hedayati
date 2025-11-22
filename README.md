@@ -27,10 +27,7 @@ I’m building a **modular analytics platform** for market data that can eventua
   - A simple **Streamlit dashboard** for interactive exploration
   - Cloud deployment (GCP / AWS) for scheduled jobs and scaling
 
-🔗 **Repo:** `Trading-Lab` (WIP)  
-_(Once it’s public / ready, link it here: `https://github.com/doublehm/trading-lab`)_  
-
-> **What it shows:** ETL skills, data modelling, Python scripting, working with real external data, and a strong path toward data engineering.
+🔗 **Repo:**  [Trading Lab](https://github.com/doublehm/trading-lab)
 
 ---
 
@@ -51,7 +48,6 @@ I used data every day to improve performance in a real store environment:
   - **Reduced customer complaints** by improving turnaround times and tracking bottlenecks
 - Worked closely with managers and front-line staff to turn numbers into **practical changes** on the floor
 
-> **What it shows:** I can connect data to operations, explain insights in simple language, and support real business decisions.
 
 ---
 
